@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+speaky_usage.sqlite3
+.venv/
+venv/
